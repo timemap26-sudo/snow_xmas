@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>雪花聖誕村|用 iPad 鏡頭玩的聖誕遊戲</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="揮揮手就能玩!堆雪人、雪球大戰、拆禮物、布置聖誕樹、滑雪、溜冰、冰上釣魚、駕馴鹿車送禮物、爬煙囪,九個溫馨聖誕小遊戲,一個人或兩個人一起玩。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://timemap26-sudo.github.io/snow_xmas/">
+<meta property="og:title" content="雪花聖誕村|揮揮手就能玩的聖誕遊戲">
+<meta property="og:description" content="打開 iPad 鏡頭,用雙手堆雪人、打雪仗、拆禮物、布置聖誕樹,還能駕著馴鹿車飛天送禮物、陪聖誕老人爬煙囪。一個人玩,兩個人一起玩更熱鬧!">
+<meta property="og:image" content="https://timemap26-sudo.github.io/snow_xmas/social/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2356">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="聖誕村"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="icon" href="assets/icon-192.png">
+<link rel="preload" href="assets/huninn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-label="遊戲畫面"></canvas>
+<div id="vig"></div>
+<div id="splats"></div>
+
+<header id="hud">
+  <div class="tools"><button id="home" class="round hit" aria-label="回村子"></button><button id="music" class="round hit" aria-label="音樂開關"></button></div>
+  <div id="badge0" class="badge p0"><i></i><b>0</b></div>
+  <div id="mid"><div id="clock"><span></span></div><div id="meters"><div class="meter p0"><u></u><em></em></div><div class="meter p1"><u></u><em></em></div></div></div>
+  <div id="badge1" class="badge p1"><b>0</b><i></i></div>
+</header>
+<div id="mirror"><video id="cam" playsinline muted></video><span id="mirmsg"></span></div>
+<div id="hint" role="status"></div>
+<div id="pops"></div>
+<div id="poses"></div>
+<div id="banners"></div>
+
+<section id="start" class="screen on">
+  <h1 class="logo"><span lang="en">Merry Christmas</span><strong>雪花聖誕村</strong></h1>
+  <div class="starts">
+    <button id="goCam" class="btn big red hit"></button>
+    <button id="goTouch" class="btn big cream hit"></button>
+  </div>
+  <p class="fine" id="startMsg">鏡頭畫面只留在這台裝置上,不會錄影也不會上傳。</p>
+</section>
+
+<section id="menu" class="screen">
+  <div class="menuhead"><h2>今天想玩什麼?</h2>
+    <div class="seg" role="radiogroup" aria-label="人數"><button id="one" class="hit" role="radio"></button><button id="two" class="hit" role="radio"></button></div></div>
+  <div id="cards"></div>
+  <p id="menufoot"></p>
+</section>
+
+<section id="howto" class="screen dim"><div class="paper"><h2></h2><ol></ol><p class="where"></p><button class="btn red hit" id="play"></button></div></section>
+<section id="result" class="screen dim"><div class="paper"><div class="stars"></div><h2></h2><p></p><div class="versus"></div>
+  <div class="row"><button class="btn red hit" id="again">再玩一次</button><button class="btn green hit" id="back">回村子</button><button class="btn cream hit" id="shoot"></button></div><div id="raise"><i></i><span></span></div></div></section>
+<section id="photo" class="screen dim"><div class="paper wide"><canvas id="card" width="1600" height="1200"></canvas><div class="row"><button class="btn red hit" id="save">儲存照片</button><button class="btn cream hit" id="closePhoto">好了</button></div></div></section>
+<div id="count"></div>
+<div id="cursors"></div>
+<div id="wipe" class="on"><svg viewBox="-50 -50 100 100"><g id="wf"></g></svg><p>村子正在下雪…</p></div>
+<noscript>這個遊戲需要開啟 JavaScript。</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
